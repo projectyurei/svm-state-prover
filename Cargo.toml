@@ -1,0 +1,15 @@
+ [package]
+ name = "svm-state-prover"
+ version = "0.1.0"
+ edition = "2021"
+
+ [dependencies]
+ sha256 = "1"
+
+ [lib]
+ name = "svm_state_prover"
+ path = "src/lib.rs"
+
+ [[example]]
+ name = "demo"
+ path = "examples/demo.rs"
